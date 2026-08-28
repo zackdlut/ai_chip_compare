@@ -1,0 +1,6 @@
+{
+  "name": "AI Chip Architecture Animator",
+  "description": "Interactive animated visualizer illustrating the working principles and architectures of next-gen AI chips (Taalas, d-Matrix, Etched, Groq, Cerebras).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
